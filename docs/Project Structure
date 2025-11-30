@@ -1,0 +1,25 @@
+# Project Structure
+
+
+blitzs-app/
+├── client/                 # React Frontend
+│   ├── public/
+│   └── src/
+│       ├── components/     # Reusable components
+│       ├── pages/         # Page components
+│       ├── dashboard/     # User & Admin dashboards
+│       ├── styles/        # Global styles
+│       ├── utils/         # Utility functions
+│       ├── services/      # API services
+│       └── assets/        # Images, icons
+├── server/                # Node.js Backend
+│   ├── models/           # Database models
+│   ├── routes/           # API routes
+│   ├── controllers/      # Route controllers
+│   ├── middleware/       # Authentication middleware
+│   ├── config/           # Database config
+│   └── utils/            # Backend utilities
+└── docs/                 # Documentation
+
+
+
